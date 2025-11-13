@@ -1,0 +1,7 @@
+HelloGitApp/HelloGitApp/bin
+HelloGitApp/HelloGitApp/obj
+HelloGitApp/.vs
+*.user
+*.suo
+*.cache
+*.log
